@@ -26,10 +26,13 @@ still on wip Im sorry mwahahahaha
 - I love bread if ya know
 - I'm not the one who speak bad things okay- 
 
-<details>
+<reason I yume xiao>
+when I see Xiao in the first liyue arc,I'm thinking if I 
+fall in love at first sight...so I yume him until now!!!
 
 
 </details>
+
 
 <details>
 
