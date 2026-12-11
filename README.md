@@ -31,15 +31,13 @@ when I see Xiao in the first liyue arc,I'm thinking if I
 fall in love at first sight...so I yume him until now!!!
 
 
-</details>
 
 
-<details>
 
 
-</details>
 
-<details>
+
+
 <summary> my favorite things</summary>
 
 - Anime
@@ -48,13 +46,12 @@ fall in love at first sight...so I yume him until now!!!
 - reading 
 
 
-</details>
 
 ---
 
 <div align="center">
 
-*ੈ✩‧₊˚have a nice day!˚₊‧✩*
+‧₊˚have a nice day!˚₊‧
 
 ♡ bye bye mwehehehe 
 
