@@ -40,7 +40,7 @@ fall in love at first sight...so I yume him until now!!!
 
 <summary> my favorite things</summary>
 
-- Anime
+- mangas
 - Music
 - Drawing
 - reading 
