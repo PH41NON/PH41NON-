@@ -1,6 +1,6 @@
 <div align="center"
   
-<img src="https://pin.it/6v8qQBSLs" width="500" alt="Deskripsi Gambar">
+<img src="https://skowt.cc/a/zf6YXo2fe" width="500" alt="Deskripsi Gambar">
 
 # ▷ Choco ◀❦
 HIII!!!!Welcome WELCOME EHEHEHE
